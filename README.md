@@ -1,10 +1,10 @@
 # ZeroHero / System Administration · إدارة الأنظمة
 
-[ZeroHero](https://github.com/ZeroHero-Labs) · [Collection 1.1](https://github.com/ZeroHero-Labs/Hero-SysAdmin/releases/tag/v1.1.0) · [SHA-256 1.1](https://github.com/ZeroHero-Labs/Hero-SysAdmin/releases/download/v1.1.0/SHA256SUMS.txt) · [Release 1.0](https://github.com/ZeroHero-Labs/Hero-SysAdmin/releases/tag/v1.0.0) · [SHA-256](https://github.com/ZeroHero-Labs/Hero-SysAdmin/releases/download/v1.0.0/SHA256SUMS.txt) · [Issues](https://github.com/ZeroHero-Labs/Hero-SysAdmin/issues)
+[ZeroHero](https://github.com/ZeroHero-Labs) · [Collection 1.2](https://github.com/ZeroHero-Labs/Hero-SysAdmin/releases/tag/v1.2.0) · [SHA-256 1.2](https://github.com/ZeroHero-Labs/Hero-SysAdmin/releases/download/v1.2.0/SHA256SUMS.txt) · [Collection 1.1](https://github.com/ZeroHero-Labs/Hero-SysAdmin/releases/tag/v1.1.0) · [SHA-256 1.1](https://github.com/ZeroHero-Labs/Hero-SysAdmin/releases/download/v1.1.0/SHA256SUMS.txt) · [Release 1.0](https://github.com/ZeroHero-Labs/Hero-SysAdmin/releases/tag/v1.0.0) · [SHA-256](https://github.com/ZeroHero-Labs/Hero-SysAdmin/releases/download/v1.0.0/SHA256SUMS.txt) · [Issues](https://github.com/ZeroHero-Labs/Hero-SysAdmin/issues)
 
-New in collection 1.1 • The new apps add XLSX reports, session activity, optional notifications and a Save settings button for language, theme and alerts. Settings are saved next to the EXE.
+In 1.2, select a row for details. Collapse the sidebar with ☰. Click a chart bar to see the result count for that run. Use Save settings to keep preferences beside the EXE.
 
-الأدوات الجديدة بتدعم تصدير Excel وسجل الجلسة والتنبيهات. حفظ اللغة والمظهر اختياري جنب ملف التشغيل.
+في إصدار ١٫٢ اختار صف لعرض التفاصيل، واضغط ☰ لو محتاج مساحة أكبر للجدول. اضغط على عمود في الرسم عشان تعرف عدد النتائج في كل مرة. حفظ الإعدادات اختياري.
 
 **Windows x64** · Each new utility is a single unsigned EXE with the runtime bundled. No PowerShell or separate .NET installation is required. Temporary extraction may occur. Verify the hash before running. Start normally and elevate only when necessary.
 
@@ -18,6 +18,11 @@ Switch language or theme in the sidebar. Right-click rows for actions. Search an
 
 | Tool · الأداة | الاستخدام | Download · تحميل |
 |---|---|---|
+| [Hero Profile Manager](https://github.com/ZeroHero-Labs/Hero-SysAdmin#hero-profile-manager) · Profile data copy | نسخ بيانات المستخدم | [EXE](https://github.com/ZeroHero-Labs/Hero-SysAdmin/releases/download/v1.2.0/HeroProfileManager.exe) |
+| [Hero Service Manager](https://github.com/ZeroHero-Labs/Hero-SysAdmin#hero-service-manager) · Service state and dependencies | الخدمات والاعتماديات | [EXE](https://github.com/ZeroHero-Labs/Hero-SysAdmin/releases/download/v1.2.0/HeroServiceManager.exe) |
+| [Hero Storage Analyzer](https://github.com/ZeroHero-Labs/Hero-SysAdmin#hero-storage-analyzer) · Disk and pool health | الأقراص ومجموعات التخزين | [EXE](https://github.com/ZeroHero-Labs/Hero-SysAdmin/releases/download/v1.2.0/HeroStorageAnalyzer.exe) |
+| [Hero Virtual Manager](https://github.com/ZeroHero-Labs/Hero-SysAdmin#hero-virtual-manager) · Local Hyper-V | إدارة Hyper-V | [EXE](https://github.com/ZeroHero-Labs/Hero-SysAdmin/releases/download/v1.2.0/HeroVirtualManager.exe) |
+| [Hero File Lock](https://github.com/ZeroHero-Labs/Hero-SysAdmin#hero-file-lock) · Local file owners | البرامج اللي فاتحة الملف | [EXE](https://github.com/ZeroHero-Labs/Hero-SysAdmin/releases/download/v1.2.0/HeroFileLock.exe) |
 | [Hero Server Health](https://github.com/ZeroHero-Labs/Hero-SysAdmin#hero-server-health) · Windows health snapshot | حالة الخوادم | [EXE](https://github.com/ZeroHero-Labs/Hero-SysAdmin/releases/download/v1.1.0/HeroServerHealth.exe) |
 | [Hero File Server Manager](https://github.com/ZeroHero-Labs/Hero-SysAdmin#hero-file-server-manager) · SMB sessions and shares | المشاركات والجلسات | [EXE](https://github.com/ZeroHero-Labs/Hero-SysAdmin/releases/download/v1.1.0/HeroFileServerManager.exe) |
 | [Hero GPO Analyzer](https://github.com/ZeroHero-Labs/Hero-SysAdmin#hero-gpo-analyzer) · Policy sources and precedence | مصادر السياسات | [EXE](https://github.com/ZeroHero-Labs/Hero-SysAdmin/releases/download/v1.1.0/HeroGPOAnalyzer.exe) |
@@ -40,6 +45,66 @@ Switch language or theme in the sidebar. Right-click rows for actions. Search an
 | [Hero Uninstaller](https://github.com/ZeroHero-Labs/Hero-Tools#hero-uninstaller) · Desktop app removal and review | إزالة برامج سطح المكتب ومراجعة البقايا | [EXE](https://github.com/ZeroHero-Labs/Hero-Tools/releases/download/v1.3.0/HeroUninstaller.exe) |
 
 Existing tools retain their original guides and releases. الأدوات السابقة محتفظة بروابطها الأصلية.
+
+## Hero Profile Manager
+
+Start with Profiles to see last use. Measure counts readable files. Copy profile creates a separate folder and leaves the source intact. Close apps first. Locked files, inaccessible folders and links can be skipped. This is a file copy, not a complete account migration.
+
+<div dir="rtl">
+
+من Profiles هتشوف آخر استخدام للحساب. اقفل البرامج قبل النسخ واختار مكان آمن خارج البروفايل. راجع الملفات اللي ما اتنسختش، خصوصًا لو الحساب مفتوح. النسخة مش بتنقل حساب ويندوز نفسه.
+
+</div>
+
+![Hero Profile Manager sample](HeroProfileManager.png)
+
+## Hero Service Manager
+
+Select a service and open Details for dependencies and host CPU time and memory. Shared processes include other services. Watch polls every 15 seconds. Right-click to start, stop or save and restore the basic startup mode. Delayed start and recovery settings are outside this backup.
+
+<div dir="rtl">
+
+لو خدمة وقفت، اختارها وافتح Details قبل ما تشغّلها. هتشوف الاعتماديات واستهلاك العملية اللي ممكن تشترك فيها كذا خدمة. من كليك يمين تقدر تحفظ نوع التشغيل الأساسي وترجّعه. إعدادات التأخير والاسترداد مش ضمن النسخة.
+
+</div>
+
+![Hero Service Manager sample](HeroServiceManager.png)
+
+## Hero Storage Analyzer
+
+Storage flags volumes below 10% free space. Compare physical disks, pools and virtual disk resiliency with Disk models. A hardware RAID controller may only expose one logical disk. Use its own console to confirm member health.
+
+<div dir="rtl">
+
+لو المساحة الفاضية أقل من ١٠٪ هتلاقي تنبيه. قارن بيانات الأقراص مع Storage Spaces. لو كارت RAID بيعرض قرص واحد لويندوز، راجع حالة كل هارد من برنامج الكارت.
+
+</div>
+
+![Hero Storage Analyzer sample](HeroStorageAnalyzer.png)
+
+## Hero Virtual Manager
+
+Open VMs on a Hyper-V host. Select a guest for Start VM or Guest shutdown. Refresh to confirm the result. Shutdown requires guest integration. Checkpoints are listed for review. CPU and dynamic memory readings depend on host counters.
+
+<div dir="rtl">
+
+شغّل البرنامج على مضيف Hyper-V. من كليك يمين اختار تشغيل أو إغلاق طبيعي وبعدها حدّث القائمة. الإغلاق محتاج استجابة النظام الضيف. نقاط الحفظ للعرض، وقراءات الأداء حسب العدادات المتاحة.
+
+</div>
+
+![Hero Virtual Manager sample](HeroVirtualManager.png)
+
+## Hero File Lock
+
+Select a file and check the process ID and owner reported by Restart Manager and WMI. Save work before requesting a window close. Refresh to check the result. A process using the file may not hold an exclusive lock.
+
+<div dir="rtl">
+
+اختار الملف وراجع اسم البرنامج ورقم العملية والمستخدم. احفظ شغلك الأول، وبعد طلب إغلاق النافذة اعمل تحديث. ظهور البرنامج معناه إنه بيستخدم الملف، مش بالضرورة هو اللي مانع التعديل.
+
+</div>
+
+![Hero File Lock sample](HeroFileLock.png)
 
 ## Hero Server Health
 
